@@ -3517,7 +3517,6 @@
                       "sessionId": "d34304a6-a726-4dec-b1cd-9c4a3c192a0d",
                       "serverCreated": "2021-09-01T11:19:58.796Z",
                       "serverUpdated": "2021-09-11T16:19:58.796Z",
-                      "clientUpdated": "2021-09-11T16:14:58.796Z",
                       "duration": 120910,
                       "source": "https://example.com/",
                       "aggregations": {
@@ -3929,7 +3928,6 @@
                       "sessionId": "d34304a6-a726-4dec-b1cd-9c4a3c192a0d",
                       "serverCreated": "2021-09-01T11:19:58.796Z",
                       "serverUpdated": "2021-09-11T16:19:58.796Z",
-                      "clientUpdated": "2021-09-11T16:14:58.796Z",
                       "duration": 120910,
                       "source": "https://example.com/",
                       "aggregations": {
@@ -4363,7 +4361,6 @@
                       "sessionId": "d34304a6-a726-4dec-b1cd-9c4a3c192a0d",
                       "serverCreated": "2021-09-01T11:19:58.796Z",
                       "serverUpdated": "2021-09-11T16:19:58.796Z",
-                      "clientUpdated": "2021-09-11T16:14:58.796Z",
                       "duration": 120910,
                       "source": "https://example.com/",
                       "aggregations": {
@@ -4717,7 +4714,6 @@
                       "sessionId": "d34304a6-a726-4dec-b1cd-9c4a3c192a0d",
                       "serverCreated": "2021-09-01T11:19:58.796Z",
                       "serverUpdated": "2021-09-11T16:19:58.796Z",
-                      "clientUpdated": "2021-09-11T16:14:58.796Z",
                       "duration": 120910,
                       "source": "https://example.com/",
                       "aggregations": {
@@ -5133,7 +5129,6 @@
                       "sessionId": "d34304a6-a726-4dec-b1cd-9c4a3c192a0d",
                       "serverCreated": "2021-09-01T11:19:58.796Z",
                       "serverUpdated": "2021-09-11T16:19:58.796Z",
-                      "clientUpdated": "2021-09-11T16:14:58.796Z",
                       "duration": 120910,
                       "source": "https://example.com/",
                       "aggregations": {
